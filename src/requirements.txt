@@ -1,0 +1,6 @@
+ffmpeg-python
+PyYAML
+demucs
+torch
+torchaudio
+torchcodec

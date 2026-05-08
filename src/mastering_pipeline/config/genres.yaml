@@ -1,0 +1,78 @@
+genres:
+  house:
+    bass:
+      mono: true
+      eq_low_shelf: { freq: 70, gain: 3.0, Q: 0.7 }
+    drums:
+      eq_peak: { freq: 60, gain: 1.0, Q: 1.0 }
+    vocals:
+      eq_presence: { freq: 3000, gain: 1.5, Q: 1.0 }
+    stereo:
+      low_end_mono_freq: 150
+    loudnorm:
+      lra: 7.0
+  techno:
+    bass:
+      mono: true
+      eq_low_shelf: { freq: 60, gain: 3.5, Q: 0.7 }
+    drums:
+      eq_peak: { freq: 60, gain: 1.5, Q: 1.0 }
+    vocals:
+      eq_presence: { freq: 3500, gain: 1.0, Q: 1.0 }
+    stereo:
+      low_end_mono_freq: 150
+    loudnorm:
+      lra: 6.0
+  goa:
+    bass:
+      mono: true
+      eq_low_shelf: { freq: 80, gain: 3.0, Q: 0.7 }
+    drums:
+      eq_peak: { freq: 60, gain: 1.0, Q: 1.0 }
+    vocals:
+      eq_presence: { freq: 3000, gain: 1.0, Q: 1.0 }
+    stereo:
+      low_end_mono_freq: 120
+    loudnorm:
+      lra: 7.0
+  soul:
+    bass:
+      mono: false
+      eq_low_shelf: { freq: 100, gain: 2.5, Q: 0.5 }
+    vocals:
+      eq_harshness_cut: { freq: 5000, gain: -1.5, Q: 1.0 }
+    other:
+      eq_high_shelf_cut: { freq: 10000, gain: -1.0, Q: 0.7 }
+    stereo:
+      low_end_mono_freq: 80
+    loudnorm:
+      lra: 11.0
+  rap:
+    bass:
+      mono: false
+      eq_low_shelf: { freq: 80, gain: 3.5, Q: 0.7 }
+    vocals:
+      eq_harshness_cut: { freq: 4500, gain: -1.0, Q: 1.0 }
+    other:
+      eq_high_shelf_cut: { freq: 12000, gain: -0.5, Q: 0.7 }
+    stereo:
+      low_end_mono_freq: 100
+    loudnorm:
+      lra: 10.0
+  reggae:
+    bass:
+      mono: false
+      eq_low_shelf: { freq: 90, gain: 3.5, Q: 0.5 }
+    vocals:
+      eq_harshness_cut: { freq: 5000, gain: -1.0, Q: 1.0 }
+    other:
+      eq_high_shelf_cut: { freq: 8000, gain: -1.0, Q: 0.7 }
+    stereo:
+      low_end_mono_freq: 80
+    loudnorm:
+      lra: 11.0
+
+default_loudnorm:
+  i: -14.0
+  tp: -1.0
+  lra: 7.0
