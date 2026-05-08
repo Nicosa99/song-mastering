@@ -3,3 +3,4 @@ temp/
 output/
 input/
 *.kate-swp
+__pycache__/
